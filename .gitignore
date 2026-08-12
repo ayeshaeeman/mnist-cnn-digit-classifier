@@ -1,0 +1,4 @@
+MNIST/
+testing_data/
+__pycache__/
+*.pyc
